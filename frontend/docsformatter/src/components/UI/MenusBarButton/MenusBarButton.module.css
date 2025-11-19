@@ -1,0 +1,12 @@
+.menubar_btn{
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+}
+
+.menubar_btn:hover{
+    background-color: #ffd8d5;
+    cursor: pointer;
+}

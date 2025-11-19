@@ -1,0 +1,58 @@
+.text_tools_bar{
+    position: absolute;
+    left: 0;
+    width: 100%;
+    background: white;
+    margin-top: 1px;
+    height: 50px;
+}
+
+.tools_wrapper{
+    padding: 0px 10px;
+    display: flex;
+    margin-top: 1px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: inherit;
+}
+
+.tools_wrapper span {
+    height: 100%;
+}
+
+.tools_wrapper::-webkit-scrollbar {
+    height: 3px;
+}
+
+.tools_wrapper::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 1px;
+}
+
+.tools_wrapper::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 1px;
+}
+
+.tools_wrapper::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.tools_wrapper_item:not(:first-child){
+    margin-left: 10px;
+}
+
+.pinicon_btn button{
+    background: white;
+    height: inherit;
+    display: flex;
+    padding: 0;
+    width: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.pinicon_img{
+    width: 60%;
+    object-fit: contain;
+}
