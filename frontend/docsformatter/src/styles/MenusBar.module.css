@@ -6,3 +6,9 @@
 .tools_select{
     z-index: 2;
 }
+
+.auth_wrapper {
+  margin-left: auto; /* Сдвигает в правый край */
+  display: flex;
+  align-items: center;
+}

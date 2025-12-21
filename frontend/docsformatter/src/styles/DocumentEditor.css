@@ -1,5 +1,34 @@
-.main-editor-cont{
+.editor-wrapper {
     display: flex;
-    margin-top: 115px;
+    flex-direction: column;
+    height: 100%;
+    margin-top: 135px;
+    align-items: center;
+}
+
+.ruler-wrapper {
+    position: fixed;
+    top: 27px;
+    z-index: 50;
+    background: #fff;
+    display: flex;
     justify-content: center;
 }
+
+/* editor скроллится */
+.editor-scroll {
+    flex: 1;
+    overflow-y: auto;
+    
+    /* центр страницы */
+    display: flex;
+    justify-content: center;
+}
+
+.superdoc__tools{
+    display: none !important;
+}
+
+/* .main-editor-cont {
+    width: 794px;
+} */

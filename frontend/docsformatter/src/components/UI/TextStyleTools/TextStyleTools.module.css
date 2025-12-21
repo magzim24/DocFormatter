@@ -1,0 +1,38 @@
+/* src/components/UI/TextStyleTools/TextStyleTools.module.css */
+.style_tools_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 36px;
+}
+
+.style_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.style_btn:hover {
+    background-color: #f5f5f5;
+    border-color: #ccc;
+}
+
+.style_btn.active {
+    background-color: #e6f0ff;
+    border-color: #99c9ff;
+    box-shadow: 0 0 0 2px rgba(100, 150, 255, 0.2);
+}
+
+.style_icon {
+    width: 18px;
+    height: 18px;
+    opacity: 0.8;
+}

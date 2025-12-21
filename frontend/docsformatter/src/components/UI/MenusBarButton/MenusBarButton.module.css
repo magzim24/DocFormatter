@@ -1,12 +1,23 @@
 .menubar_btn{
-    padding: 10px 14px;
+    padding: 10px 8px;
     border: none;
     border-radius: 6px;
     background-color: white;
     font-size: 14px;
+    display: flex;
 }
 
-.menubar_btn:hover{
-    background-color: #ffd8d5;
+.menubar_btn:hover {
+    background-color: #e6f0ff;     /* лЄгкий голубоватый оттенок Ч в тон активным кнопкам */
     cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.menubar_btn:active {
+    background-color: #e6f0ff;     /* чуть темнее при клике Ч как у .active */
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.menubar_btn img{
+    width: 18px;
 }

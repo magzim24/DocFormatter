@@ -7,9 +7,9 @@ import classes from '../styles/Header.module.css'
 export default function Header({document, setDocumentFile}){
     return (
         <div className={classes.header_cont}>
-            <TitleServiceBar className={classes.titleBar} title="Редактор"/>
-            <HorizDel/>
-            <MenusBar document={document} OnFileLoad={setDocumentFile}/>            
+            {/* <TitleServiceBar className={classes.titleBar} title="Редактор"/> */}
+            {/* <HorizDel/> */}
+            <MenusBar documentFile={document} OnFileLoad={setDocumentFile}/>            
             <HorizDel/>
         </div>  
     )

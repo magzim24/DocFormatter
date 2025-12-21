@@ -1,58 +1,85 @@
-.text_tools_bar{
+/* src/components/styles/FormattingToolsBar.module.css */
+.text_tools_bar {
     position: absolute;
     left: 0;
     width: 100%;
     background: white;
     margin-top: 1px;
     height: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    /* z-index: 10; */
 }
 
-.tools_wrapper{
-    padding: 0px 10px;
+.tools_wrapper {
+    padding: 0 12px;
     display: flex;
+    align-items: center;
     margin-top: 1px;
     overflow-x: auto;
     overflow-y: hidden;
     height: inherit;
+    gap: 12px; /* вместо margin-left у items */
 }
 
 .tools_wrapper span {
-    height: 100%;
+    height: 36px; /* единая высота элементов */
 }
 
 .tools_wrapper::-webkit-scrollbar {
-    height: 3px;
+    height: 4px;
 }
 
 .tools_wrapper::-webkit-scrollbar-track {
     background: #f0f0f0;
-    border-radius: 1px;
+    border-radius: 2px;
 }
 
 .tools_wrapper::-webkit-scrollbar-thumb {
-    background: #888;
-    border-radius: 1px;
+    background: #ccc;
+    border-radius: 2px;
 }
 
 .tools_wrapper::-webkit-scrollbar-thumb:hover {
-    background: #555;
+    background: #aaa;
 }
 
-.tools_wrapper_item:not(:first-child){
-    margin-left: 10px;
-}
-
-.pinicon_btn button{
-    background: white;
-    height: inherit;
+/* Единый отступ между элементами — через gap в wrapper, а не через :not(:first-child) */
+.tools_wrapper_item {
     display: flex;
-    padding: 0;
-    width: 30px;
-    justify-content: center;
     align-items: center;
 }
 
-.pinicon_img{
-    width: 60%;
-    object-fit: contain;
+/* Стиль кнопки пина — в единой стилистике с другими кнопками тулбара */
+.pinicon_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
+
+.pinicon_btn:hover {
+    background-color: #f5f5f5;
+    border-color: #ccc;
+}
+
+.pinicon_btn:active,
+.pinicon_btn.pinned { /* если нужно отдельный стиль для "закреплённого" состояния */
+    background-color: #e6f0ff;
+    border-color: #99c9ff;
+    box-shadow: 0 0 0 2px rgba(100, 150, 255, 0.2);
+}
+
+.pinicon_img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+

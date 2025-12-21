@@ -1,0 +1,33 @@
+/* src/components/UI/FileTag/FileTag.module.css */
+.tag {
+  display: flex;
+  align-items: center;
+  padding: 4px 12px;
+  background: #e6f0ff;
+  border: 1px solid #99c9ff;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #333;
+  gap: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  cursor: default;
+}
+
+.file_name {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.close_icon {
+  width: 14px;
+  height: 14px;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.close_icon:hover {
+  opacity: 1;
+}

@@ -1,0 +1,57 @@
+/* src/components/styles/FontFamily.module.css */
+.field_wrapper {
+    display: flex;
+    align-items: center;
+    height: 36px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    cursor: default; /* чтобы курсор не был "текст" */
+}
+
+.text_display {
+    flex: 1;
+    height: 100%;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #333;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text_display:empty::before {
+    content: attr(data-placeholder);
+    color: #aaa;
+}
+
+.text_display:focus {
+    outline: none;
+}
+
+.dropdown_button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 100%;
+    background: transparent;
+    border-left: 1px solid #eee;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dropdown_button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dropdown_button img {
+    width: 12px;
+    height: 12px;
+    opacity: 0.7;
+}

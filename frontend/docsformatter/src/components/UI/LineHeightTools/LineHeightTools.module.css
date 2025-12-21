@@ -1,0 +1,33 @@
+/* src/components/UI/LineHeightTools/LineHeightTools.module.css */
+.field_wrapper {
+    display: flex;
+    align-items: center;
+    height: 36px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.number_input {
+    width: 50px;
+    height: 100%;
+    padding: 0 8px;
+    border: none;
+    font-size: 14px;
+    text-align: center;
+    color: #333;
+    background: transparent;
+}
+
+.number_input::placeholder {
+    color: #aaa;
+}
+
+.number_input:focus {
+    outline: none;
+}
+
+/* Стили для CustomSelect (стрелка) будут унаследованы из вашего общего компонента */
+/* Если нужно — можно добавить отдельный класс, но обычно CustomSelect сам обрабатывает кнопку */
